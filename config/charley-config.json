@@ -1,6 +1,0 @@
-{
-  "sensitivity": "HIGH",
-  "default_action": "BLOCK",
-  "deep_scan_enabled": false,
-  "max_model_ms_warning": 293
-}
