@@ -567,6 +567,29 @@ def _process_classification(self, event: dict):
 
 ---
 
+## Time Breakdown
+
+**Total: ~4 hours**
+
+- Setup & structure: 20 min
+- Core aggregation logic: 60 min
+- Pydantic models: 30 min
+- FastAPI endpoints: 45 min
+- Config management: 30 min
+- Testing: 30 min
+- Documentation: 45 min
+
+**What I'd add with more time:**
+- Time-bucketed aggregations (by hour/day)
+- HTML dashboard with charts
+- More comprehensive tests (API integration tests)
+- Docker containerization
+- CI/CD configuration (GitHub Actions)
+- Performance benchmarking
+- Additional analytics endpoints (top_warned_urls, etc.)
+
+---
+
 ## Contact
 
 For questions about this implementation, please contact:
