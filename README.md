@@ -109,12 +109,6 @@ uvicorn src.api:app --reload
 # Server starts on http://localhost:8000
 ```
 
-**Alternative: Use the startup script**
-```bash
-chmod +x run.sh
-./run.sh
-```
-
 ---
 
 ## API Documentation
